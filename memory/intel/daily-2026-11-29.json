@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "generated_at": "2026-11-29 16:39",
-  "status": "pending",
+  "status": "scored",
   "items": [
     {
       "num": 1,
@@ -110,5 +110,249 @@
       ],
       "source": "code.claude.com"
     }
-  ]
+  ],
+  "scored_at": "2026-11-29 16:41",
+  "scores": [
+    {
+      "num": 1,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 5→3] 跳过，与AI工具选型和一人公司无关",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 2,
+      "title": "AI News Today, November 29: Top Stories",
+      "link": "https://aiweekly.co/ai-news-today",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 4→3] 下载DeepSeek开源数学模型本地试跑，零成本验证",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 0,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "num": 3,
+      "title": "Artificial intelligence",
+      "link": "https://apnews.com/hub/artificial-intelligence",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 4→3] 无需关注，大厂博弈新闻，无落地动作",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 0,
+          "leverage": 1,
+          "total": 2
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "抽测Claude Agent SDK与LangGraph，记录部署成本",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready Comparison | by Pratik K Rupareliya",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "按120+工具清单做成本/学习曲线选型表",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 5,
+      "action": "[供应商降权] 仅作交叉参考，LangChain自评有偏向需验证",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 5
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 7,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "读孤独危机部分，设计单人业务的协作补偿机制",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 7→6] 仅作激励，不投入时间",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 9,
+      "title": "7 AI SaaS Startups Built by Solo Founders (and How You Can Do It Too)",
+      "link": "https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 7→6] 选1个Photo AI类案例，拆解技术栈与定价",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "[供应商降权] 立即上手1M上下文跑长文档，纳入日常工作流",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 3,
+          "total": 9
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    }
+  ],
+  "conclusion": "研判时间：2026-11-29 16:41（北京时间）\n参与 Worker：deepseek, glm\n评分标准：OPC-CONFIG.md 三维评分（相关性/可行性/杠杆率 0-3）\n交叉审查：3 个挑战 / 3 个已解决 （多数投票）\n\n🔥 高优先级（≥7 分，3 条）：\n  - #4「The 10 Best AI Agent Frameworks in 2026 」总分 7 → 抽测Claude Agent SDK与LangGraph，记录部署成本\n  - #5「Top AI Agent Frameworks in 2026: A Produ」总分 7 → 按120+工具清单做成本/学习曲线选型表\n  - #7「One-Person Business AI: The Solo Founder」总分 7 → 读孤独危机部分，设计单人业务的协作补偿机制\n\n📌 中优先级（5-6 分，4 条）：\n  - #6「The best AI agent frameworks in 2026」总分 5 → [供应商降权] 仅作交叉参考，LangChain自评有偏向需验证\n  - #8「The One-Person Unicorn: How Solo Founder」总分 6 → [硬约束降级: ≥7上限 7→6] 仅作激励，不投入时间\n  - #9「7 AI SaaS Startups Built by Solo Founder」总分 6 → [硬约束降级: ≥7上限 7→6] 选1个Photo AI类案例，拆解技术栈与定价\n  - #10「What's new - Claude Code Docs」总分 6 → [供应商降权] 立即上手1M上下文跑长文档，纳入日常工作流\n\n💰 本次研判 Token 消耗：\n  - DeepSeek V4 Flash：6 次调用 / 输入 8,240 tokens / 输出 11,820 tokens / ≈ $0.0028\n  - GLM-4-Flash：5 次调用 / 输入 7,226 tokens / 输出 2,382 tokens / ≈ $0.0000\n  **合计 ≈ $0.0028**\n\n---\n\n📋 PM 审核 (warning):\n多个条目存在分歧和硬约束降级，影响研判质量。\n建议: 关注分歧大的条目，复核硬约束降级的原因。\n⚠️ 建议人工复核——存在中度分歧和硬约束降级\n标记条目:\n  - #1 [分歧大]: 硬约束降级\n  - #2 [分歧大]: 硬约束降级\n  - #3 [分歧大]: 硬约束降级\n  - #5 [分歧大]: 硬约束降级\n  - #6 [分歧大]: 硬约束降级\n  - #8 [分歧大]: 硬约束降级\n  - #9 [分歧大]: 硬约束降级\n  - #10 [分歧大]: 硬约束降级\n"
 }
