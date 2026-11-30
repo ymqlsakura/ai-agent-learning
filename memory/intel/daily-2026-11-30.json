@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 17:45",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "snippet": "The artificial intelligence boom is on track to help lift Manhattan's office market to its strongest year since 2000. But as the real estate market tightens, ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nytimes.com"
+    },
+    {
+      "num": 2,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "AI labs sitting on 'bombshell' revelations that could cause global chaos, experts believe · Google told to cease building Belgian datacentre over lack of ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence - Latest AI News and Analysis",
+      "link": "https://www.wsj.com/tech/ai?page=1",
+      "snippet": "The latest artificial intelligence news coverage focusing on the technology, tools and the companies building AI technology.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#new-tool"
+      ],
+      "source": "www.wsj.com"
+    },
+    {
+      "num": 4,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready Comparison | by Pratik K Rupareliya",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "snippet": "OpenAI launched its Agents SDK in 2026, providing a native framework for building agent workflows on top of GPT models. The SDK abstracts tool ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "pub.towardsai.net"
+    },
+    {
+      "num": 5,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 6,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built an identical agent in all ten major frameworks (Mastra, Eve, LangGraph, OpenAI Agents SDK, Vercel AI SDK, Pydantic AI, CrewAI, ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 7,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the idea became real, and how a solo founder can realistically ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 8,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "snippet": "A one-person business AI can now run what took a team of 20 — 29.8M solopreneurs prove it. But the 2026 data reveals a loneliness crisis ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "lonelyentrepreneur.com"
+    },
+    {
+      "num": 9,
+      "title": "The one-person startup: how AI tools in 2026 turn solo founders into full teams - cofound.to",
+      "link": "https://cofound.to/en/blog/one-person-startup-ai-tools-2026",
+      "snippet": "AI can now take over almost all central roles a solo founder needs for an MVP, including development, UX, content, marketing, and customer ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC",
+        "#new-tool"
+      ],
+      "source": "cofound.to"
+    },
+    {
+      "num": 10,
+      "title": "The new @claude is not the old @claude",
+      "link": "https://thenewstack.io/tns-daily/june-23-2026/",
+      "snippet": "Then in December, Anthropic added Claude Code to Slack, letting developers tag Claude in a conversation and have it spin up a full coding ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "thenewstack.io"
+    }
+  ]
+}
