@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05 16:57",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587",
+      "snippet": "President Donald Trump plans to visit a computer chip factory in Arizona to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "abcnews.com"
+    },
+    {
+      "num": 2,
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://www.facebook.com/7NEWS/posts/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruisin/1573004034855593/",
+      "snippet": "BREAKING USA NEWS – DECEMBER 4, 2026 President Donald Trump visits Arizona to promote America's growing artificial intelligence and semiconductor industry.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.facebook.com"
+    },
+    {
+      "num": 3,
+      "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
+      "link": "https://www.courant.com/2026/12/04/trump-arizona-chip-factory-ai/",
+      "snippet": "President Donald Trump is speaking at a computer chip factory in Arizona to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.courant.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "The best tools for AI agents in 2026, picked by job: Monid for paid tools, AgentMail for inboxes, Browser Use, Firecrawl, HydraDB, Hyperspell, ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 6,
+      "title": "The Best AI Agent Frameworks for 2026 (Ranked by Someone Who's Shipped With All of Them)",
+      "link": "https://hackernoon.com/the-best-ai-agent-frameworks-for-2026-ranked-by-someone-whos-shipped-with-all-of-them",
+      "snippet": "1 — LangGraph. The framework that saved my sanity. · 2 — CrewAI · 3–OpenAI Agents SDK · 4–AutoGen (Microsoft) · 5 — Semantic Kernel · 6 — Pydantic AI.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "hackernoon.com"
+    },
+    {
+      "num": 7,
+      "title": "7 AI Tools That Run a One-Person Business in 2026 — No Staff, No Code. Read more at the link below.",
+      "link": "https://www.facebook.com/Entrepreneur/posts/7-ai-tools-that-run-a-one-person-business-in-2026-no-staff-no-coderead-more-at-t/1502106118454262/",
+      "snippet": "With the right AI tools, a single founder can research markets, design workflows, analyze numbers, engage customers, and make strategic ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#vibe-coding",
+        "#new-tool"
+      ],
+      "source": "www.facebook.com"
+    },
+    {
+      "num": 8,
+      "title": "The Billion-Dollar Company of One - Entrepreneur UK",
+      "link": "https://uk.entrepreneur.com/entrepreneurs/the-billion-dollar-company-of-one/500329",
+      "snippet": "A single founder can now launch a software platform using AI to write code, create branding, and automate customer support. What once demanded ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#new-tool"
+      ],
+      "source": "uk.entrepreneur.com"
+    },
+    {
+      "num": 9,
+      "title": "5 More Solo AI Startup Ideas That Can Make You Rich in 2026 | by Tanmoy Das",
+      "link": "https://medium.com/write-a-catalyst/5-more-solo-ai-startup-ideas-that-can-make-you-rich-in-2026-d388fa363250",
+      "snippet": "You do not need a team to build an AI business. These 5 solo startup ideas use AI leverage to create profitable businesses.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [],
+      "source": "medium.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
