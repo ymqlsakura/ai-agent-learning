@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "generated_at": "2026-12-05 16:57",
-  "status": "pending",
+  "status": "scored",
   "items": [
     {
       "num": 1,
@@ -107,5 +107,249 @@
       ],
       "source": "code.claude.com"
     }
-  ]
+  ],
+  "scored_at": "2026-12-05 16:59",
+  "scores": [
+    {
+      "num": 1,
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "跳过，与一人公司业务无直接关联",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 2,
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://www.facebook.com/7NEWS/posts/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruisin/1573004034855593/",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "重复转载，直接忽略",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 0,
+          "leverage": 0,
+          "total": 1
+        },
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        }
+      }
+    },
+    {
+      "num": 3,
+      "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
+      "link": "https://www.courant.com/2026/12/04/trump-arizona-chip-factory-ai/",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "重复新闻，忽略",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 0,
+          "total": 2
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "收藏候选清单，但以官方文档核对",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 5,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 5,
+      "action": "[供应商降权] 作选型对照表参考，勿当定论",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 6,
+      "title": "The Best AI Agent Frameworks for 2026 (Ranked by Someone Who's Shipped With All of Them)",
+      "link": "https://hackernoon.com/the-best-ai-agent-frameworks-for-2026-ranked-by-someone-whos-shipped-with-all-of-them",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "精读并整理框架选型笔记",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 7,
+      "title": "7 AI Tools That Run a One-Person Business in 2026 — No Staff, No Code. Read more at the link below.",
+      "link": "https://www.facebook.com/Entrepreneur/posts/7-ai-tools-that-run-a-one-person-business-in-2026-no-staff-no-coderead-more-at-t/1502106118454262/",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "找到原文链接再判断是否深读",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 5
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 8,
+      "title": "The Billion-Dollar Company of One - Entrepreneur UK",
+      "link": "https://uk.entrepreneur.com/entrepreneurs/the-billion-dollar-company-of-one/500329",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "精读，提炼一人公司运营模式",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 9,
+      "title": "5 More Solo AI Startup Ideas That Can Make You Rich in 2026 | by Tanmoy Das",
+      "link": "https://medium.com/write-a-catalyst/5-more-solo-ai-startup-ideas-that-can-make-you-rich-in-2026-d388fa363250",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 2,
+      "total": 5,
+      "action": "略读，只摘可落地点子",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 4
+        },
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "[供应商降权] 立即试用插件与百万上下文功能",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 3,
+          "total": 9
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    }
+  ],
+  "conclusion": "研判时间：2026-12-05 16:59（北京时间）\n参与 Worker：deepseek, glm\n评分标准：OPC-CONFIG.md 三维评分（相关性/可行性/杠杆率 0-3）\n\n📌 中优先级（5-6 分，7 条）：\n  - #4「The 10 Best AI Agent Frameworks in 2026 」总分 6 → 收藏候选清单，但以官方文档核对\n  - #5「The best AI agent frameworks in 2026」总分 5 → [供应商降权] 作选型对照表参考，勿当定论\n  - #6「The Best AI Agent Frameworks for 2026 (R」总分 6 → 精读并整理框架选型笔记\n  - #7「7 AI Tools That Run a One-Person Busines」总分 6 → 找到原文链接再判断是否深读\n  - #8「The Billion-Dollar Company of One - Entr」总分 6 → 精读，提炼一人公司运营模式\n  - #9「5 More Solo AI Startup Ideas That Can Ma」总分 5 → 略读，只摘可落地点子\n  - #10「What's new - Claude Code Docs」总分 6 → [供应商降权] 立即试用插件与百万上下文功能\n\n💰 本次研判 Token 消耗：\n  - DeepSeek V4 Flash：5 次调用 / 输入 7,430 tokens / 输出 10,053 tokens / ≈ $0.0024\n  - GLM-4-Flash：5 次调用 / 输入 7,364 tokens / 输出 1,949 tokens / ≈ $0.0000\n  **合计 ≈ $0.0024**\n\n---\n\n📋 PM 审核 (warning):\n存在分歧和硬约束降级，需人工复核\n建议: 关注分歧和降级条目，进行人工复核\n⚠️ 建议人工复核——存在中度分歧和硬约束降级\n标记条目:\n  - #4 [分歧大]: 评分差 1 分\n  - #5 [被降级]: 硬约束降级\n  - #10 [被降级]: 硬约束降级\n"
 }
