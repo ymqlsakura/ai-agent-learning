@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "generated_at": "2026-12-08 19:48",
-  "status": "pending",
+  "status": "scored",
   "items": [
     {
       "num": 1,
@@ -107,5 +107,189 @@
       ],
       "source": "code.claude.com"
     }
-  ]
+  ],
+  "scored_at": "2026-12-08 19:50",
+  "scores": [
+    {
+      "num": 1,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "[强制梯度 4→3] 关注AI监管动态",
+      "worker_scores": {
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "num": 2,
+      "title": "AI News: CNN's coverage on artificial intelligence and related advanced machine learning",
+      "link": "https://www.cnn.com/business/tech/ai-news-artificial-intelligence-updates",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "[强制梯度 4→3] 关注AI技术最新动态",
+      "worker_scores": {
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "num": 3,
+      "title": "AI for Physical Environments Puts an Additional $1 Trillion of U.S. Work Within Reach of AI, New Cognizant Research Finds",
+      "link": "https://investors.cognizant.com/news-and-events/news/news-details/2026/AI-for-Physical-Environments-Puts-an-Additional-1-Trillion-of-U-S--Work-Within-Reach-of-AI-New-Cognizant-Research-Finds/default.aspx",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 6→3] [硬约束降级: ≥7上限 7→6] 研究AI在物理环境中的应用潜力",
+      "worker_scores": {
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 3,
+      "total": 8,
+      "action": "评估AI代理框架的适用性",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 5,
+      "title": "I Tried 10 AI Agent Frameworks in 2026 — Here's the Honest Guide I Wish I Had Earlier",
+      "link": "https://pub.towardsai.net/i-tried-10-ai-agent-frameworks-in-2026-heres-the-honest-guide-i-wish-i-had-earlier-16da216282da",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 3,
+      "total": 8,
+      "action": "参考AI代理框架的实际应用",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 7→6] [供应商降权] 了解不同AI代理框架的特点",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 7,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 3,
+      "total": 8,
+      "action": "学习一人公司AI应用案例",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 8,
+      "title": "7 AI SaaS Startups Built by Solo Founders (and How You Can Do It Too)",
+      "link": "https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 8→6] 分析一人公司AI SaaS产品案例",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 9,
+      "title": "How Are Solo Founders Building Startups With AI in 2026? - MVP Development",
+      "link": "https://mvpdevelopment.company/blog/solo-founder-ai-startup",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 8→6] 了解一人公司AI创业过程",
+      "worker_scores": {
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "[供应商降权] 关注Claude Code更新",
+      "worker_scores": {
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 7
+        }
+      }
+    }
+  ],
+  "conclusion": "研判时间：2026-12-08 19:49（北京时间）\n参与 Worker：deepseek, glm\n评分标准：OPC-CONFIG.md 三维评分（相关性/可行性/杠杆率 0-3）\n\n🔥 高优先级（≥7 分，3 条）：\n  - #4「The 10 Best AI Agent Frameworks in 2026 」总分 8 → 评估AI代理框架的适用性\n  - #5「I Tried 10 AI Agent Frameworks in 2026 —」总分 8 → 参考AI代理框架的实际应用\n  - #7「One-Person Business AI: The Solo Founder」总分 8 → 学习一人公司AI应用案例\n\n📌 中优先级（5-6 分，4 条）：\n  - #6「The best AI agent frameworks in 2026」总分 6 → [硬约束降级: ≥7上限 7→6] [供应商降权] 了解不同AI代理框架的特点\n  - #8「7 AI SaaS Startups Built by Solo Founder」总分 6 → [硬约束降级: ≥7上限 8→6] 分析一人公司AI SaaS产品案例\n  - #9「How Are Solo Founders Building Startups 」总分 6 → [硬约束降级: ≥7上限 8→6] 了解一人公司AI创业过程\n  - #10「What's new - Claude Code Docs」总分 6 → [供应商降权] 关注Claude Code更新\n\n💰 本次研判 Token 消耗：\n  - DeepSeek V4 Flash：2 次调用 / 输入 3,715 tokens / 输出 6,144 tokens / ≈ $0.0014\n  - GLM-4-Flash：2 次调用 / 输入 3,694 tokens / 输出 1,030 tokens / ≈ $0.0000\n  **合计 ≈ $0.0014**\n\n---\n\n📋 PM 审核 (warning):\n存在分歧和硬约束降级，需人工复核\n建议: 关注分歧和降级条目，进行人工复核\n⚠️ 建议人工复核——存在中度分歧和硬约束降级\n标记条目:\n  - #4 [分歧大]: 评分差3分\n  - #6 [被降级]: 硬约束降级\n  - #8 [分歧大]: 评分差2分\n  - #9 [被降级]: 硬约束降级\n  - #10 [被降级]: 硬约束降级\n"
 }
