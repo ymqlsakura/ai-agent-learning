@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 19:48",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "6 December 2026 · UK business secretary rejects calls for new law to regulate AI. Dec 6 2026 05.28 EST · 'Stab in the back': Sellers close shops on Etsy in key ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 2,
+      "title": "AI News: CNN's coverage on artificial intelligence and related advanced machine learning",
+      "link": "https://www.cnn.com/business/tech/ai-news-artificial-intelligence-updates",
+      "snippet": "Latest news on AI tech in 2025 and beyond. Find CNN's most recent coverage on artificial intelligence and information about related tech.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.cnn.com"
+    },
+    {
+      "num": 3,
+      "title": "AI for Physical Environments Puts an Additional $1 Trillion of U.S. Work Within Reach of AI, New Cognizant Research Finds",
+      "link": "https://investors.cognizant.com/news-and-events/news/news-details/2026/AI-for-Physical-Environments-Puts-an-Additional-1-Trillion-of-U-S--Work-Within-Reach-of-AI-New-Cognizant-Research-Finds/default.aspx",
+      "snippet": "AI for Physical Environments Puts an Additional $1 Trillion of U.S. Work Within Reach of AI, New Cognizant Research Finds · Average job exposure rises from 39% ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "investors.cognizant.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "I Tried 10 AI Agent Frameworks in 2026 — Here's the Honest Guide I Wish I Had Earlier",
+      "link": "https://pub.towardsai.net/i-tried-10-ai-agent-frameworks-in-2026-heres-the-honest-guide-i-wish-i-had-earlier-16da216282da",
+      "snippet": "A practical comparison of 10 AI agent frameworks in 2026, including LangGraph, CrewAI, AutoGen, DSPy, and OpenAI Agents SDK, with real-world ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "pub.towardsai.net"
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 7,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "snippet": "A one-person business AI can now run what took a team of 20 — 29.8M solopreneurs prove it. But the 2026 data reveals a loneliness crisis ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "lonelyentrepreneur.com"
+    },
+    {
+      "num": 8,
+      "title": "7 AI SaaS Startups Built by Solo Founders (and How You Can Do It Too)",
+      "link": "https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too",
+      "snippet": "Seven AI SaaS products built by solo founders, including Photo AI, HeadshotPro and TypingMind: what they sell, what they earn, and the playbook to copy.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "sigmaschool.co"
+    },
+    {
+      "num": 9,
+      "title": "How Are Solo Founders Building Startups With AI in 2026? - MVP Development",
+      "link": "https://mvpdevelopment.company/blog/solo-founder-ai-startup",
+      "snippet": "A solo founder AI startup in 2026 runs on AI as the first draft of almost every job: research, prototypes, code, support replies and marketing ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "mvpdevelopment.company"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
