@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 00:17",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "AI News: CNN's coverage on artificial intelligence and related advanced ...",
+      "link": "https://www.cnn.com/business/tech/ai-news-artificial-intelligence-updates",
+      "snippet": "Latest news on AI tech in 2025 and beyond. The market is starting to separate the AI winners from the losers Nvidia CEO Jensen Huang. Criminal investigation ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.cnn.com"
+    },
+    {
+      "num": 2,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "AI attacks targeted at least 17 US states' unemployment systems · Amazon trials step-climbing robot delivery dog in Texas · Elizabeth Warren suggests jail time ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 3,
+      "title": "AI safety can't wait—We need bold action now to protect the public",
+      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "snippet": "AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states. Agentic AI has vastly accelerated the pace and ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "blogs.microsoft.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 6,
+      "title": "The Best AI Agent Frameworks for 2026 (Ranked by Someone Who's ...",
+      "link": "https://hackernoon.com/the-best-ai-agent-frameworks-for-2026-ranked-by-someone-whos-shipped-with-all-of-them",
+      "snippet": "1 — LangGraph. The framework that saved my sanity. · 2 — CrewAI · 3–OpenAI Agents SDK · 4–AutoGen (Microsoft) · 5 — Semantic Kernel · 6 — Pydantic AI.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "hackernoon.com"
+    },
+    {
+      "num": 7,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar ...",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "A one-person unicorn is a startup valued at a billion dollars or more that is founded, built, and largely operated by a single person who uses ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 8,
+      "title": "7 AI SaaS Startups Built by Solo Founders (and How You Can Do It Too)",
+      "link": "https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too",
+      "snippet": "Seven AI SaaS products built by solo founders, including Photo AI, HeadshotPro and TypingMind: what they sell, what they earn, and the playbook to copy.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "sigmaschool.co"
+    },
+    {
+      "num": 9,
+      "title": "Can a solo founder realistically build a $1B company in the AI era? : r/SaaS",
+      "link": "https://www.reddit.com/r/SaaS/comments/1rlodwv/can_a_solo_founder_realistically_build_a_1b/",
+      "snippet": "Solo founder builds to $1M–$10M ARR. Proves strong product + distribution. Then decides whether to stay small or build a team to scale further.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.reddit.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "The weekly dev digest highlights the features most likely to change how you work. Each entry includes runnable code, a short demo, and a link to the full ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
