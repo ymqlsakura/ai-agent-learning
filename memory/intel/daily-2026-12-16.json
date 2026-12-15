@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 04:13",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - Latest AI News and Analysis",
+      "link": "https://www.wsj.com/tech/ai",
+      "snippet": "Oracle Earnings Give Nasdaq a Lift · Meta Fined Nearly $300 Million in France Over Online Ad Practices · Tesla Wins EU Approval for Assisted Driving Rollout · Tech ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.wsj.com"
+    },
+    {
+      "num": 2,
+      "title": "Artificial intelligence",
+      "link": "https://www.nbcnews.com/artificial-intelligence",
+      "snippet": "NBC News NOW. AI development sparks escalating safety concerns amid wave of cyberattacks · NBC News NOW. Sen. Blumenthal calls for AI toymakers to implement ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nbcnews.com"
+    },
+    {
+      "num": 3,
+      "title": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+      "link": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
+      "snippet": "OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "apnews.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 6,
+      "title": "The Best AI Agent Frameworks for 2026 (Ranked by Someone Who's ...",
+      "link": "https://hackernoon.com/the-best-ai-agent-frameworks-for-2026-ranked-by-someone-whos-shipped-with-all-of-them",
+      "snippet": "1 — LangGraph. The framework that saved my sanity. · 2 — CrewAI · 3–OpenAI Agents SDK · 4–AutoGen (Microsoft) · 5 — Semantic Kernel · 6 — Pydantic AI.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "hackernoon.com"
+    },
+    {
+      "num": 7,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar ...",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the , and largely operated by a single person who uses AI as a ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 8,
+      "title": "7 AI SaaS Startups Built by Solo Founders (2026)",
+      "link": "https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too",
+      "snippet": "Seven AI SaaS products built by solo founders, including Photo AI, HeadshotPro and TypingMind: what they sell, what they earn, and the playbook to copy.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "sigmaschool.co"
+    },
+    {
+      "num": 9,
+      "title": "Solo Founders Rise: 36% of Startups Now Led by One Person",
+      "link": "https://www.linkedin.com/posts/guillermoflor_%F0%9D%9F%AE%F0%9D%9F%AC%F0%9D%9F%AE%F0%9D%9F%B2-%F0%9D%98%84%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B9-%F0%9D%97%AF%F0%9D%97%B2-%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%B3%F0%9D%97%B6%F0%9D%97%BF%F0%9D%98%80%F0%9D%98%81-activity-7406784696673656832-qpgE",
+      "snippet": "2026 will be the first year with a 1-person company worth $1 billion … 2017 to 36% in 2024. Advances in AI tools reduce startup costs and ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC",
+        "#new-tool"
+      ],
+      "source": "www.linkedin.com"
+    },
+    {
+      "num": 10,
+      "title": "Claude Platform release notes",
+      "link": "https://platform.claude.com/docs/en/release-notes/overview",
+      "snippet": "For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository. December 14, 2026. The Plugins API is out of beta ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude",
+        "#new-tool"
+      ],
+      "source": "platform.claude.com"
+    }
+  ]
+}
