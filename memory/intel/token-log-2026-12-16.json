@@ -5,17 +5,17 @@
   "workers": {
     "deepseek": {
       "calls": 5,
-      "prompt_tokens": 7790,
-      "completion_tokens": 8660,
-      "cost_estimate_usd": 0.002302
+      "prompt_tokens": 7743,
+      "completion_tokens": 12561,
+      "cost_estimate_usd": 0.0028420000000000003
     },
     "glm": {
       "calls": 5,
-      "prompt_tokens": 7755,
-      "completion_tokens": 1591,
+      "prompt_tokens": 7687,
+      "completion_tokens": 2184,
       "cost_estimate_usd": 0.0
     }
   },
-  "total_cost_estimate_usd": 0.002302,
-  "timestamp": "2026-12-16 04:16"
+  "total_cost_estimate_usd": 0.002842,
+  "timestamp": "2026-12-16 20:19"
 }
