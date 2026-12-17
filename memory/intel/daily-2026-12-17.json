@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "generated_at": "2026-12-17 15:08",
-  "status": "pending",
+  "status": "scored",
   "items": [
     {
       "num": 1,
@@ -113,5 +113,249 @@
       ],
       "source": "code.claude.com"
     }
-  ]
+  ],
+  "scored_at": "2026-12-17 15:11",
+  "scores": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - Latest AI News and Analysis",
+      "link": "https://www.wsj.com/tech/ai",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 4→3] 仅作背景扫描，不投入精力",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 2,
+      "title": "States sue AI companies over 'imminent' threat posed by products & ...",
+      "link": "https://www.youtube.com/watch?v=BMA4FLij_5A",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "跟踪进展，暂无行动价值",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        }
+      }
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 5→3] 收藏，留意第三方模型评估生态",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 0,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "先选一个框架跑通最小Agent",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready Comparison",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "作为第4条的补充阅读",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 3,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[供应商降权] 只看LangChain自身局限段落",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 7,
+      "title": "One-Person Businesses Using AI: 2026 - FutureWarns",
+      "link": "https://futurewarns.com/one-person-businesses-using-ai-2026/",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "摘取市场数据背书一人公司叙事",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 8,
+      "title": "One-Person Company: AI Business Models That Work (2026)",
+      "link": "https://www.taskade.com/blog/one-person-companies",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[供应商降权] 按30天计划拆出最小可行步骤",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 9,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026 - The ...",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "当情绪素材，忽略收入数字",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 5,
+      "action": "[供应商降权] 读本周digest，试用跨会话消息",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 6
+        }
+      }
+    }
+  ],
+  "conclusion": "研判时间：2026-12-17 15:11（北京时间）\n参与 Worker：deepseek, glm\n评分标准：OPC-CONFIG.md 三维评分（相关性/可行性/杠杆率 0-3）\n\n🔥 高优先级（≥7 分，2 条）：\n  - #7「One-Person Businesses Using AI: 2026 - F」总分 7 → 摘取市场数据背书一人公司叙事\n  - #9「One-Person Business AI: The Solo Founder」总分 7 → 当情绪素材，忽略收入数字\n\n📌 中优先级（5-6 分，5 条）：\n  - #4「The 10 Best AI Agent Frameworks in 2026 」总分 6 → 先选一个框架跑通最小Agent\n  - #5「Top AI Agent Frameworks in 2026: A Produ」总分 6 → 作为第4条的补充阅读\n  - #6「The best AI agent frameworks in 2026」总分 6 → [供应商降权] 只看LangChain自身局限段落\n  - #8「One-Person Company: AI Business Models T」总分 6 → [供应商降权] 按30天计划拆出最小可行步骤\n  - #10「What's new - Claude Code Docs」总分 5 → [供应商降权] 读本周digest，试用跨会话消息\n\n💰 本次研判 Token 消耗：\n  - DeepSeek V4 Flash：5 次调用 / 输入 7,802 tokens / 输出 12,068 tokens / ≈ $0.0028\n  - GLM-4-Flash：5 次调用 / 输入 7,773 tokens / 输出 2,564 tokens / ≈ $0.0000\n  **合计 ≈ $0.0028**\n\n---\n\n📋 PM 审核 (warning):\n存在分歧和硬约束降级，部分条目评分不一致\n建议: 关注分歧和降级条目，进行人工复核\n⚠️ 建议人工复核——存在分歧和硬约束降级\n标记条目:\n  - #1 [分歧大]: deepseek与glm评分差1\n  - #3 [被降级]: 被硬约束降级\n  - #6 [被降级]: 被硬约束降级\n  - #7 [分歧大]: deepseek与glm评分差1\n  - #8 [被降级]: 被硬约束降级\n  - #10 [被降级]: 被硬约束降级\n"
 }
