@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 14:28",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Breaking News, World News and Video from Al Jazeera",
+      "link": "https://www.aljazeera.com/",
+      "snippet": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more. AI is opening a new frontier of exploitation … ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.aljazeera.com"
+    },
+    {
+      "num": 2,
+      "title": "AI News: 5 Things That Blew My Mind This Week",
+      "link": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+      "snippet": "In this week's AI news, I compare Google's latest image editing features with Midjourney's new model, test Canva's free Cora AI agent, and experience Rivian's ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.youtube.com"
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "snippet": "States Sue A.I. Companies Over 'Ultrahazardous Activity' · news analysis. The Nvidia Scandal and A.I. · How Russian Operators Use A.I. to Lure Foreigners Into War.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nytimes.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "10 AI Agent Frameworks You Should Know in 2026: LangGraph, CrewAI ...",
+      "link": "https://medium.com/@atnoforgenai/10-ai-agent-frameworks-you-should-know-in-2026-langgraph-crewai-autogen-more-2e0be4055556",
+      "snippet": "10 AI Agent Frameworks You Should Know in 2026: LangGraph, CrewAI, AutoGen & More The framework landscape exploded in 2026.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "medium.com"
+    },
+    {
+      "num": 6,
+      "title": "AI Agent Frameworks: 9 Best for 2026 by Use Case",
+      "link": "https://sthenostechnologies.com/blogs/best-ai-agent-frameworks/",
+      "snippet": "The top AI agent frameworks for 2026 compared: LangChain, LangGraph, AutoGen, CrewAI, LlamaIndex, Semantic Kernel and more,",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "sthenostechnologies.com"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "The first AI-powered billion-dollar solo startup is coming by 2028 driven by AI agents, no-code tools, and global digital distribution.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar ...",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "When AI agents can do the work of an entire department, one clear-headed founder can suddenly operate at the scale of a full company. This guide ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#AI-agent",
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "The One-Person Startup OS: Build a Company Solo in 2026",
+      "link": "https://www.the-ai-corner.com/p/one-person-startup-operating-system-2026",
+      "snippet": "The AI-native operating system for solo founders: the 4-stage build, the 12-function prompt library, 30+ copy-paste Claude prompts, and the ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#Claude",
+        "#OPC"
+      ],
+      "source": "www.the-ai-corner.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "The weekly dev digest highlights the features most likely to change how you work. Each entry includes runnable code, a short demo, and a link to the full ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
