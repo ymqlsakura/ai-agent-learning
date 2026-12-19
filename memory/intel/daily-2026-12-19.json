@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 14:06",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "snippet": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nytimes.com"
+    },
+    {
+      "num": 2,
+      "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall ...",
+      "link": "https://www.google.com/goto?url=CAESmAEBxCJF19hsA9tDn6Gym4c-CeQRlUHRsaIjFu7aaJxGxFqJPdPLvPMqiu69Tz2lCJ5J1M_FBdXyLE0DKKwVZKqjheeZIL2e38CItxs7Zfm4X7G-fgegA3irXzZ4Iqdb1QOtfrTy9FJDa1RW3v9kXipdzd1Bp6fMgRvyL8-ZjXk86KBaL3Eli-84Dwrk1HLxmJKspGOQOwW7Ww&gsessionid=-rrx2Iq3vicP2aNO5ZoJ7FgP891DqJFtEkWNJNoAwBW8K6d4usfENw",
+      "snippet": "AI has also helped boost the economy by fueling large stock-market gains for the biggest tech firms, including Nvidia as well as Google, Microsoft and Amazon.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.google.com"
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence coverage from Axios",
+      "link": "https://www.google.com/goto?url=CAEScAHEIkXXFcVnIHG-adCMlvGyqAuOG5hHj25JFzbXOKOuSrHAY33yvaaHGFqOi42x7-CVfRt2BoitDb2bK_uYkwpzsaJY4CuEjVGIU5wjTkO62nQcyULI-F_X3_yDov0syB5vlLpcDWYkPI54GTmSPTI&gsessionid=-rrx2Iq3vicP2aNO5ZoJ7FgP891DqJFtEkWNJNoAwBW8K6d4usfENw",
+      "snippet": "Meta's AI ambitions circle back to advertising · Commerce Department adds dozens of foreign companies to blacklist · The latest AI wants to work with you, not ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.google.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single ...",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "An agent framework is the layer between an LLM API and a production system. The model can decide; the framework handles everything around the ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready Comparison",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "snippet": "OpenAI launched its Agents SDK in 2026, providing a native framework for building agent workflows on top of GPT models. The SDK abstracts tool ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "pub.towardsai.net"
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026 - LangChain",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "OpenAI CEO Sam Altman recently revealed that he believes the first $1 billion solo startup will be built by one person with a laptop, ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the idea became real, and how a solo founder can realistically ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "The One-Person Startup OS: Build a Company Solo in 2026",
+      "link": "https://www.the-ai-corner.com/p/one-person-startup-operating-system-2026",
+      "snippet": "The AI-native operating system for solo founders: the 4-stage build, the 12-function prompt library, 30+ copy-paste Claude prompts, and the ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#Claude",
+        "#OPC"
+      ],
+      "source": "www.the-ai-corner.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
