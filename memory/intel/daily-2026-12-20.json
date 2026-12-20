@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 14:08",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "snippet": "Highlights · States Sue A.I. Companies Over 'Ultrahazardous Activity' · news analysis. The Nvidia Scandal and A.I. · How Russian Operators Use A.I. to Lure ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nytimes.com"
+    },
+    {
+      "num": 2,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "AI-enabled hacks leave cybersecurity firms 'maxed out' 12.00 EST. AI is supposed to replace millions of workers. Google AI researcher resigns, warning of 'AI ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 3,
+      "title": "States sue AI companies over 'imminent' threat posed by ...",
+      "link": "https://www.youtube.com/watch?v=BMA4FLij_5A",
+      "snippet": "California police are saying they recovered $200 million worth of stolen Nvidia chips and arrested two men in connection with operation;",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.youtube.com"
+    },
+    {
+      "num": 4,
+      "title": "AI agent frameworks and tools for AI agents compared (2026)",
+      "link": "https://cloudomation.com/agents-tools-en/ai-agent-frameworks-and-tools-for-ai-agents-compared-2026/",
+      "snippet": "AI agent frameworks and tools for AI agents compared: LangChain/LangGraph, CrewAI, Microsoft Agent Framework, Copilot Studio, OutSystems, Nango, UiPath and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "cloudomation.com"
+    },
+    {
+      "num": 5,
+      "title": "New Governance Frameworks Offer a Roadmap for Managing Risks Unique to Agentic AI",
+      "link": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/01/roadmap-for-managing-risks-unique-to-agentic-ai",
+      "snippet": "Agentic AI presents new opportunities for users and businesses to extend and expand the reach and effect of existing AI tools. Unlike generative ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "www.dwt.com"
+    },
+    {
+      "num": 6,
+      "title": "AI Agent Governance For APIs - Access Per Identity, Per API",
+      "link": "https://www.postman.com/lp/passport-by-postman/",
+      "snippet": "",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.postman.com"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "OpenAI CEO Sam Altman recently revealed that he believes the first $1 billion solo startup will be built by one person with a laptop, ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the idea became real, and how a solo founder can realistically ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "The One-Person Startup OS: Build a Company Solo in 2026",
+      "link": "https://www.the-ai-corner.com/p/one-person-startup-operating-system-2026",
+      "snippet": "The AI-native operating system for solo founders: the 4-stage build, the 30-day rollout that lets one person run like a 30-person team.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.the-ai-corner.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "A weekly digest of notable Claude Code features, with code snippets, demos, and context on why they matter. ... August 17–21, 2026. /design : a research ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
