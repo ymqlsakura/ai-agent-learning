@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 15:09",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial intelligence",
+      "link": "https://apnews.com/hub/artificial-intelligence",
+      "snippet": "Don't miss an update on the latest artificial intelligence news from The Associated Press.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "apnews.com"
+    },
+    {
+      "num": 2,
+      "title": "AI Business | Latest News & Updates",
+      "link": "https://www.bbc.com/news/topics/cd1904ree0nt",
+      "snippet": "Latest News · I asked an AI bot to make my phone calls. · His stunning exam results sparked suspicions of AI cheating - then he was found dead · Pupils in NI use ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.bbc.com"
+    },
+    {
+      "num": 3,
+      "title": "Tech firms resume gains on fresh AI-linked optimism",
+      "link": "https://www.afp.com/en/tech-firms-resume-gains-fresh-ai-linked-optimism",
+      "snippet": "Tech firms rose Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector despite long-running ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.afp.com"
+    },
+    {
+      "num": 4,
+      "title": "AI-powered Hacking Kits Supercharge Cyber Criminals",
+      "link": "https://www.barrons.com/news/ai-powered-hacking-kits-supercharge-cyber-criminals-5e233c52",
+      "snippet": "This new breed of tools includes ARTEX, PentAGI, CyberStrikeAI and a number of other so-called \"agentic offensive frameworks\" (AOFs) identified ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "www.barrons.com"
+    },
+    {
+      "num": 5,
+      "title": "AI-powered hacking kits supercharge cyber criminals - Yahoo News Singapore",
+      "link": "https://sg.news.yahoo.com/ai-powered-hacking-kits-supercharge-011308525.html",
+      "snippet": "This new breed of tools includes ARTEX, PentAGI, CyberStrikeAI and a number of other so-called \"agentic offensive frameworks\" (AOFs) ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "sg.news.yahoo.com"
+    },
+    {
+      "num": 6,
+      "title": "A Look at New AI Control Frameworks from NIST & CSA",
+      "link": "https://cloudsecurityalliance.org/blog/2025/09/03/a-look-at-the-new-ai-control-frameworks-from-nist-and-csa",
+      "snippet": "NIST and CSA have each released frameworks for securing AI. AI-specific security challenges. into five initial use cases. in early 2026.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "cloudsecurityalliance.org"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "OpenAI CEO Sam Altman recently revealed that he believes the first $1 billion solo startup will be built by one person with a laptop, ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the idea became real, and how a solo founder can realistically ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "Which AI Should I Use? A Guide for Solopreneurs (2026)",
+      "link": "https://substack.jurgenappelo.com/p/which-ai-should-i-use",
+      "snippet": "Fifteen companies build their own AI models. Which one fits you? A solopreneur's guide to ChatGPT, Claude, Gemini, DeepSeek, ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "substack.jurgenappelo.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
