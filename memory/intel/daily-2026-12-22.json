@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 15:29",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "snippet": "Highlights · States Sue A.I. Companies Over 'Ultrahazardous Activity' · news analysis. The Nvidia Scandal and A.I. · How Russian Operators Use A.I. to Lure ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.nytimes.com"
+    },
+    {
+      "num": 2,
+      "title": "AI News: Artificial Intelligence Stories, Ranked | AI Weekly",
+      "link": "https://aiweekly.co/",
+      "snippet": "At OpenAI's business customers, agents now produce 76% of AI output, up from 38% in May. Google's new cyber model found more than 100 zero-days in two days, and ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "aiweekly.co"
+    },
+    {
+      "num": 3,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "OpenAI shuts down test model after it creates 'daughter', holds group wedding and starts writing poetry. AI-enabled hacks leave cybersecurity firms 'maxed out'",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 4,
+      "title": "AI agent frameworks and tools for AI agents compared (2026)",
+      "link": "https://cloudomation.com/agents-tools-en/ai-agent-frameworks-and-tools-for-ai-agents-compared-2026/",
+      "snippet": "AI agent frameworks and tools for AI agents compared: LangChain/LangGraph, CrewAI, Microsoft Agent Framework, Copilot Studio, OutSystems, Nango, UiPath and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "cloudomation.com"
+    },
+    {
+      "num": 5,
+      "title": "Best AI Security Frameworks for AI Agents in 2026: NIST AI RMF, OWASP, MITRE ATLAS, ISO 42001 and SAIL Compared",
+      "link": "https://www.pillar.security/blog/best-ai-security-frameworks-for-ai-agents-2026",
+      "snippet": "AI security frameworks for securing AI agents in 2026, compared: NIST AI RMF, OWASP, MITRE ATLAS, ISO 42001, AICM, SAIF and SAIL, ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.pillar.security"
+    },
+    {
+      "num": 6,
+      "title": "The 10 best AI agent tools for 2026 (and how tool calling works)",
+      "link": "https://exa.ai/blog/best-ai-agent-tools",
+      "snippet": "AI agents can do more than generate text. With the right tools, they can search databases, run code, use software, and retain information across sessions.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "exa.ai"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "The first AI-powered billion-dollar solo startup is coming by 2028 driven by AI agents, no-code tools, and global digital distribution.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#AI-agent",
+        "#new-tool"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "Founder Institute rebuilt its program as an AI-native accelerator designed around the solo, AI-native founder.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "The One-Person Business: Building a Solo Entrepreneur AI Stack in ...",
+      "link": "https://nexbuildhq.com/blog/solo-entrepreneur-ai-stack-2026",
+      "snippet": "How solo founders and one-person businesses use AI to operate like a ten-person team — a complete stack for marketing, sales, operations, and product decisions.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "nexbuildhq.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
