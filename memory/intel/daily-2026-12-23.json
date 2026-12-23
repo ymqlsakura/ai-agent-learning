@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 15:07",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "OpenAI shuts down test model after it creates 'daughter', holds group wedding and starts writing poetry. Dec 21 2026 07.35 EST · Bank cyber-attacks: how to pick ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 2,
+      "title": "Facing AI fears, Trump task force says in new memo it will ...",
+      "link": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/",
+      "snippet": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans · The memo cites 4 broad risks · AI tools are moving fast, some say ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#new-tool"
+      ],
+      "source": "federalnewsnetwork.com"
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence - BBC Technology",
+      "link": "https://www.bbc.com/technology/artificial-intelligence",
+      "snippet": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI. They want a slew of safety measures to be mandated, such as for AI firms to be liable ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "www.bbc.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested Every Single One)",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "Best AI Agent Frameworks 2026: Alice Labs Top 10 Ranked",
+      "link": "https://alicelabs.ai/en/insights/best-ai-agent-frameworks-2026",
+      "snippet": "Alice Labs ranks the 10 best AI agent frameworks as of November 2026: LangGraph, Microsoft Agent Framework, Claude Agent SDK, CrewAI, ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#Claude"
+      ],
+      "source": "alicelabs.ai"
+    },
+    {
+      "num": 6,
+      "title": "The 10 best AI agent tools for 2026 (and how tool calling works)",
+      "link": "https://exa.ai/blog/best-ai-agent-tools",
+      "snippet": "Anthropic's and OpenAI's APIs, Most agent tools fall into five categories: retrieval, computation, web and API integrations, file and computer use, and memory.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#Claude",
+        "#new-tool"
+      ],
+      "source": "exa.ai"
+    },
+    {
+      "num": 7,
+      "title": "The Billion-Dollar Company Of One Is Coming Faster Than You Think",
+      "link": "https://www.forbes.com/sites/markminevich/2025/08/20/the-billion-dollar-company-of-one-is-coming-faster-than-you-think/",
+      "snippet": "OpenAI CEO Sam Altman recently revealed that he believes the first $1 billion solo startup will be built by one person with a laptop, ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.forbes.com"
+    },
+    {
+      "num": 8,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building Billion-Dollar Companies With AI in 2026",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "This guide explains what a one-person unicorn actually is, why 2026 is the year the idea became real, and how a solo founder can realistically ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 9,
+      "title": "The guy who built a $1.8B company alone using AI. Here is what NYT missed. : r/Entrepreneurs",
+      "link": "https://www.reddit.com/r/Entrepreneurs/comments/1sr3o12/the_guy_who_built_a_18b_company_alone_using_ai/",
+      "snippet": "Matthew Gallagher and Medvi. He used AI to generate the images and videos for his ads. A solo founder scaled an AI driven business to a 1.8B ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.reddit.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "2026 claude plugin ・ 2026 Claude Fable 5.1: available in Claude Code with a 1M-token context window.Also ・ 2026 Resume terminal sessions",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
