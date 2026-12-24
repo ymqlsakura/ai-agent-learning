@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 15:19",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "Artificial Intelligence - BBC Technology",
+      "link": "https://www.bbc.com/technology/artificial-intelligence",
+      "snippet": "Major technology companies are issuing warnings about potential weaknesses in encryption systems. Anthropic's internal AI agents could cheat safety controls, ...",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent",
+        "#Claude"
+      ],
+      "source": "www.bbc.com"
+    },
+    {
+      "num": 2,
+      "title": "Artificial Intelligence Breaking News and Press Releases",
+      "link": "https://www.businesswire.com/newsroom/industry/technology/artificial-intelligence",
+      "snippet": "This week, Anthropic reported that AI now leads 51% of its internal R&D under the Epoch AI Automation Level (AL0–AL5) framework, driving a 146× jump in lines",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [
+        "#AI-agent",
+        "#Claude"
+      ],
+      "source": "www.businesswire.com"
+    },
+    {
+      "num": 3,
+      "title": "Artificial Intelligence News & Press Releases ...",
+      "link": "https://www.prnewswire.com/news-releases/latest-news-topics/artificial-intelligence/",
+      "snippet": "AI Wins Three International Design Awards for Its Digital Human Creation Experience. Global Adoption and Projected $212 Billion R&D Investment",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.prnewswire.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested ...",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready ...",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "snippet": "OpenAI, Anthropic, and Google all launched agent development kits in 2026. 120+ agentic AI tools across 11 categories,",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#Claude",
+        "#new-tool"
+      ],
+      "source": "pub.towardsai.net"
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 7,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building ...",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "A one-person unicorn is a startup valued at a billion dollars or more that is founded, built, and largely operated by a single person who uses ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 8,
+      "title": "Solo Founders Rise: 36% of Startups Now Led by One ...",
+      "link": "https://www.linkedin.com/posts/guillermoflor_%F0%9D%9F%AE%F0%9D%9F%AC%F0%9D%9F%AE%F0%9D%9F%B2-%F0%9D%98%84%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B9-%F0%9D%97%AF%F0%9D%97%B2-%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%B3%F0%9D%97%B6%F0%9D%97%BF%F0%9D%98%80%F0%9D%98%81-activity-7406784696673656832-qpgE",
+      "snippet": "2026 will be the first year with a 1-person company worth $1 billion Sam Altman ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.linkedin.com"
+    },
+    {
+      "num": 9,
+      "title": "The One-Person Unicorn: How Solo Founders Use AI to ...",
+      "link": "https://www.nxcode.io/resources/news/one-person-unicorn-context-engineering-solo-founder-guide-2026",
+      "snippet": "Context engineering is the most important solo founder skill in 2026: It replaces prompt engineering by architecting the entire information ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.nxcode.io"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "A weekly digest of notable Claude Code features, with code snippets, demos, and context on why they matter ... 2026. Cross-session messaging: on macOS and ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
