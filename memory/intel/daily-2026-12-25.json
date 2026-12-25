@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 15:36",
+  "status": "pending",
+  "items": [
+    {
+      "num": 1,
+      "title": "AI (artificial intelligence)",
+      "link": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "snippet": "Trump says he will approve crackdown on Chinese access to advanced AI chips · Fear among doctors after AI found to abandon medical advice as patients push back.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.theguardian.com"
+    },
+    {
+      "num": 2,
+      "title": "Artificial intelligence",
+      "link": "https://www.google.com/goto?url=CAESbAHEIkXXMAO0Wk1MxDzpvq4ouDveVxZijHa9dxD-ee0ZAOeRdfmOkZQHFj2dNf39rToKddfIkmJC07mPiCJ3Ei1coisHl8P0MIj4HwYJn4luXM9IMCqDYvLYuTZK6PnTgNrdUFlBtP8o0KDFUg&gsessionid=gkSBr68hD0sTk62FojIT0fSZZ9HEYJdNV-g1ZZyRMPv21KX8h42BQg",
+      "snippet": "latest artificial intelligence news from The Associated Press. Suicide bomber kills 27 people, wounds about 20",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.google.com"
+    },
+    {
+      "num": 3,
+      "title": "OpenAI's Altman warns AI has reached a turning point ...",
+      "link": "https://www.google.com/goto?url=CAEStAEBxCJF1xz5Dy5rzH6zvsxUh70l3kopYLiWSbWUgU0fUxwROMyaQUTRd0ye9iRoFpkffGcCgYaiCScAnd0s-Uhg3IPC64BFF14tW_b6MAzftc7i35sfKEOxTcoWJ1GUka9clQOYVRiQdxgBrhWh513HB6xpNiygahhEtrc066SeFcLJ95nJ-VL3n_uO_s0NQx4jyek3_VpoLqSev6t3V3YGIEGxj3RY_wGKqXIv0IxOsUZgIOM&gsessionid=gkSBr68hD0sTk62FojIT0fSZZ9HEYJdNV-g1ZZyRMPv21KX8h42BQg",
+      "snippet": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas.",
+      "query": "AI industry breaking news highlights this week",
+      "tags": [],
+      "source": "www.google.com"
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested ...",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "snippet": "We built the same agent in 10 frameworks, from Mastra and LangGraph to the OpenAI Agents SDK, and ran 100 live tests.",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.agentmail.to"
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready ...",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "snippet": "OpenAI, Anthropic, and Google all launched agent development kits in 2026. 120+ agentic AI tools across 11 categories,",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent",
+        "#Claude",
+        "#new-tool"
+      ],
+      "source": "pub.towardsai.net"
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares seven frameworks: LangChain, CrewAI, Microsoft Agent Framework, LlamaIndex Workflows, Google ADK, OpenAI Agents SDK, and ...",
+      "query": "new AI agent tools frameworks released 2026",
+      "tags": [
+        "#AI-agent"
+      ],
+      "source": "www.langchain.com"
+    },
+    {
+      "num": 7,
+      "title": "The One-Person Unicorn: How Solo Founders Are Building ...",
+      "link": "https://fi.co/insight/the-one-person-unicorn-how-solo-founders-are-building-billion-dollar-companies-with-ai-in-2026",
+      "snippet": "A one-person unicorn is a startup valued at a billion dollars or more that is founded, built, and largely operated by a single person who uses ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "fi.co"
+    },
+    {
+      "num": 8,
+      "title": "Can a solo founder realistically build a $1B company in the ...",
+      "link": "https://www.reddit.com/r/SaaS/comments/1rlodwv/can_a_solo_founder_realistically_build_a_1b/",
+      "snippet": "Solo founder builds to $1M–$10M ARR. Proves strong product + distribution. Then decides whether to stay small or build a team to scale further.",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "www.reddit.com"
+    },
+    {
+      "num": 9,
+      "title": "The Rise of the One-Person Company",
+      "link": "https://futuristspeaker.com/business-trends/the-rise-of-the-one-person-company/",
+      "snippet": "AI adoption among solopreneurs has reached 74% as of 2026 — meaning three out of four solo founders are now using AI for content, customer ...",
+      "query": "solo founder one person business AI startup 2026",
+      "tags": [
+        "#OPC"
+      ],
+      "source": "futuristspeaker.com"
+    },
+    {
+      "num": 10,
+      "title": "What's new - Claude Code Docs",
+      "link": "https://code.claude.com/docs/en/whats-new",
+      "snippet": "A weekly digest of notable Claude Code features, with code snippets, demos, and context on why they matter ... 2026. Cross-session messaging: on macOS and ...",
+      "query": "Claude Code new features updates 2026",
+      "tags": [
+        "#Claude"
+      ],
+      "source": "code.claude.com"
+    }
+  ]
+}
