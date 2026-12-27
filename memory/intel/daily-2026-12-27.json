@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "generated_at": "2026-12-27 15:03",
-  "status": "pending",
+  "status": "scored",
   "items": [
     {
       "num": 1,
@@ -114,5 +114,249 @@
       ],
       "source": "www.idlen.io"
     }
-  ]
+  ],
+  "scored_at": "2026-12-27 15:04",
+  "scores": [
+    {
+      "num": 1,
+      "title": "Artificial intelligence - BBC News",
+      "link": "https://www.google.com/goto?url=CAESagHEIkXX09lgDs4MSNjamMhXwvHit_XuEvLgiVyrnb0bvvXzrIFI1zDdhz-dgIcA3YDAA-XsrbyZ9p3VFINyrlpLyDU-mS-vqAT6P5fez5EbPRWUUIv5m9JIOtwOfj1OLPBZ5Mba3F-ykbw&gsessionid=A2g8To-SOqGg4JbWnvYQLsyRiSqJl_SjY3Bw-ASmQpX8L1-Sxa7rlw",
+      "relevance": 1,
+      "feasibility": 1,
+      "leverage": 1,
+      "total": 3,
+      "action": "归档，仅关注加密库安全更新公告",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 0,
+          "total": 2
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 2,
+          "total": 5
+        }
+      }
+    },
+    {
+      "num": 2,
+      "title": "Artificial Intelligence - The New York ...",
+      "link": "https://www.nytimes.com/spotlight/artificial-intelligence",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 4→3] 仅提取OpenAI Agents相关标题做线索",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 1,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 3
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 4
+        }
+      }
+    },
+    {
+      "num": 3,
+      "title": "OpenAI's Altman warns AI has reached a turning point ...",
+      "link": "https://www.google.com/goto?url=CAESsgEBxCJF1_Myu4ST2Yb3K3gz3DqT7bHwSMn2qXues5i_3HUgUlpkcAUSiD4OZdEbEUnpSehVrcPrjRJB9tU6r_VBfPNM14MYdJ6hgc6xneWUba7dfs_KECihXCWuQBZMzXtOpJumtyFHBntuqA2yNqHIeqiaGVs1kciOxsGqaR0Q5YERQVmWMSNj6epg-nlZLRsNp5qwPp5UnR14_bTlVNz0r1Bo_TH7sknjtnXWfpZ6G8rT&gsessionid=A2g8To-SOqGg4JbWnvYQLsyRiSqJl_SjY3Bw-ASmQpX8L1-Sxa7rlw",
+      "relevance": 2,
+      "feasibility": 1,
+      "leverage": 0,
+      "total": 3,
+      "action": "[强制梯度 6→3] 记入行业风向备注，不调整产品路线",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 4
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 4,
+      "title": "The 10 Best AI Agent Frameworks in 2026 (We Tested ...",
+      "link": "https://www.agentmail.to/blog/best-ai-agent-frameworks-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "取其10框架实测数据，筛1-2个自测",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 5,
+      "title": "Top AI Agent Frameworks in 2026: A Production-Ready ...",
+      "link": "https://pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "先看Claude/OpenAI ADK对比，估接入成本",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 6,
+      "title": "The best AI agent frameworks in 2026",
+      "link": "https://www.langchain.com/resources/ai-agent-frameworks",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[供应商降权] 仅作交叉验证，不据此选型",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 6
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 7,
+      "title": "One-Person Business AI: The Solo Founder Boom of 2026",
+      "link": "https://lonelyentrepreneur.com/one-person-business-ai/",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "摘29.8M数据做对外文案素材",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 1,
+          "total": 5
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 8,
+      "title": "The First Solo Unicorns Are Here: Meet the One-Person ...",
+      "link": "https://fi.co/insight/the-first-solo-unicorns-are-here-meet-the-one-person-companies-racing-to-1b-in-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 7,
+      "action": "留存案例，读完不做具体动作",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 3,
+          "total": 8
+        }
+      }
+    },
+    {
+      "num": 9,
+      "title": "how AI tools in 2026 turn solo founders into full teams",
+      "link": "https://cofound.to/en/blog/one-person-startup-ai-tools-2026",
+      "relevance": 3,
+      "feasibility": 2,
+      "leverage": 1,
+      "total": 6,
+      "action": "[硬约束降级: ≥7上限 7→6] 今天按清单试装2个工具，记录耗时",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 3,
+          "feasibility": 3,
+          "leverage": 2,
+          "total": 8
+        },
+        "glm": {
+          "relevance": 3,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "num": 10,
+      "title": "Claude Code 2 New Features Anthropic 2026",
+      "link": "https://www.idlen.io/news/claude-code-2-new-features-anthropic-2026/",
+      "relevance": 2,
+      "feasibility": 2,
+      "leverage": 2,
+      "total": 6,
+      "action": "回到Anthropic官方changelog核实新功能",
+      "worker_scores": {
+        "deepseek": {
+          "relevance": 2,
+          "feasibility": 1,
+          "leverage": 1,
+          "total": 4
+        },
+        "glm": {
+          "relevance": 2,
+          "feasibility": 2,
+          "leverage": 2,
+          "total": 6
+        }
+      }
+    }
+  ],
+  "conclusion": "研判时间：2026-12-27 15:04（北京时间）\n参与 Worker：deepseek, glm\n评分标准：OPC-CONFIG.md 三维评分（相关性/可行性/杠杆率 0-3）\n\n🔥 高优先级（≥7 分，3 条）：\n  - #4「The 10 Best AI Agent Frameworks in 2026 」总分 7 → 取其10框架实测数据，筛1-2个自测\n  - #5「Top AI Agent Frameworks in 2026: A Produ」总分 7 → 先看Claude/OpenAI ADK对比，估接入成本\n  - #8「The First Solo Unicorns Are Here: Meet t」总分 7 → 留存案例，读完不做具体动作\n\n📌 中优先级（5-6 分，4 条）：\n  - #6「The best AI agent frameworks in 2026」总分 6 → [供应商降权] 仅作交叉验证，不据此选型\n  - #7「One-Person Business AI: The Solo Founder」总分 6 → 摘29.8M数据做对外文案素材\n  - #9「how AI tools in 2026 turn solo founders 」总分 6 → [硬约束降级: ≥7上限 7→6] 今天按清单试装2个工具，记录耗时\n  - #10「Claude Code 2 New Features Anthropic 202」总分 6 → 回到Anthropic官方changelog核实新功能\n\n💰 本次研判 Token 消耗：\n  - DeepSeek V4 Flash：5 次调用 / 输入 8,533 tokens / 输出 8,779 tokens / ≈ $0.0024\n  - GLM-4-Flash：5 次调用 / 输入 8,527 tokens / 输出 1,979 tokens / ≈ $0.0000\n  **合计 ≈ $0.0024**\n\n---\n\n📋 PM 审核 (warning):\n存在分歧和硬约束降级，部分条目评分不一致。\n建议: 关注分歧和降级条目，进行人工复核。\n⚠️ 建议人工复核——存在分歧和硬约束降级\n标记条目:\n  - #2 [被降级]: 硬约束降级\n  - #3 [被降级]: 硬约束降级\n  - #6 [分歧大]: 评分差3分\n  - #9 [被降级]: 硬约束降级\n  - #10 [分歧大]: 评分差2分\n"
 }

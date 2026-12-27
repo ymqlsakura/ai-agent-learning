@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "goal": "intel-review",
+  "rounds": 5,
+  "workers": {
+    "deepseek": {
+      "calls": 5,
+      "prompt_tokens": 8533,
+      "completion_tokens": 8779,
+      "cost_estimate_usd": 0.0024240000000000004
+    },
+    "glm": {
+      "calls": 5,
+      "prompt_tokens": 8527,
+      "completion_tokens": 1979,
+      "cost_estimate_usd": 0.0
+    }
+  },
+  "total_cost_estimate_usd": 0.002424,
+  "timestamp": "2026-12-27 15:04"
+}
